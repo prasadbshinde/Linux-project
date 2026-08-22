@@ -72,7 +72,7 @@ By default:
 git clone <repository-url>
 Example:
 
-git clone https://github.com/username/dining-philosophers.git
+git clone (https://github.com/prasadbshinde/Linux-project.git)
 2. Enter the Project Directory
 
 cd dining-philosophers
